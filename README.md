@@ -46,6 +46,7 @@ V2Ray 或 Xray 的官方项目，也不提供这些项目的软件包或支持�
 - [Upstream projects](#11-upstream-projects)
 - [Contributing](#12-contributing)
 - [License / attribution](#13-license--attribution)
+- [Star History](#star-history)
 
 ## 1. Prerequisites
 
@@ -225,3 +226,7 @@ README 的部分历史安装说明来自或改编自
 [v2rayA 官方文档](https://github.com/v2rayA/v2raya.github.io)，其非代码内容同样采用
 CC BY-SA 4.0；本仓库保留来源说明并以相同方式共享修改内容。第三方软件、代码、
 商标、截图以及链接内容不因收录于本仓库而自动改用本仓库许可证。详见 [LICENSE](LICENSE)。
+
+## Star History
+
+[![GitHub star history for v2raya-ubuntu-guide](https://api.star-history.com/svg?repos=ningmoon/v2raya-ubuntu-guide&type=Date)](https://www.star-history.com/#ningmoon/v2raya-ubuntu-guide&Date)
